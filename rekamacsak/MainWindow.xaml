@@ -1,0 +1,60 @@
+﻿<Window x:Class="rekamacsak.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:rekamacsak"
+        mc:Ignorable="d"
+        Title="MainWindow"
+        Width="1920" Height="1080">
+    <Viewbox Stretch="Uniform">
+        <Grid Background="#FFD3C5B8" Width="2475">
+            <Image Name="bg" HorizontalAlignment="Left" Height="1270" Margin="1031,110,0,0" VerticalAlignment="Top" Width="1308" Source="/istockphoto-1293762741-612x612.jpg"/>
+            <Image Visibility="Collapsed" Name="futogep" HorizontalAlignment="Left" Height="298" Margin="1638,528,0,0" VerticalAlignment="Top" Width="296" Source="/4b5d1714-ad7c-4e06-b5bf-4582d94be2d2-removebg-preview.png" RenderTransformOrigin="0.5,0.5">
+                <Image.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="-27.995"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </Image.RenderTransform>
+            </Image>
+            <Image Name="macska" HorizontalAlignment="Left" Height="254" Margin="1618,546,0,0" VerticalAlignment="Top" Width="488" Source="/macska.png"/>
+            <Button Name="enni" FontSize="40" Content="Etetés" HorizontalAlignment="Left" Margin="50,50,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="Button_Click"/>
+            <Button Name="inni" FontSize="40" Content="Itatás" HorizontalAlignment="Left" Margin="50,150,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="Button_Click_1"/>
+            <Image Name="keksz" Visibility="Collapsed" HorizontalAlignment="Left" Height="116" Margin="1500,615,0,0" VerticalAlignment="Top" Width="149" Source="/17ac0f5a-b2df-426e-8a07-4f984662a6d0-removebg-preview.png"/>
+            <Image Visibility="Collapsed" Name="viz" HorizontalAlignment="Left" Height="174" Margin="1498,586,0,0" VerticalAlignment="Top" Width="175" Source="/NaturAqua-természetes-ásványvíz-1_5-l-szénsavmentes-full-removebg-preview.png" RenderTransformOrigin="0.5,0.5">
+                <Image.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="89.796"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </Image.RenderTransform>
+            </Image>
+            <TextBlock Name="dagatsagmero" HorizontalAlignment="Left" Margin="50,1163,0,0" TextWrapping="Wrap" Text="Dagatság: 0" VerticalAlignment="Top" Foreground="Black" FontSize="48" FontWeight="Bold"/>
+            <Button Name="edz" FontSize="40" Content="Edzél" HorizontalAlignment="Left" Margin="50,250,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="edz_Click"/>
+            <TextBlock Name="viszaszam" HorizontalAlignment="Left" Margin="198,268,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="48" Text="" IsEnabled="False" Foreground="Black" FontWeight="Bold"/>
+            <TextBlock Name="szomjmero" HorizontalAlignment="Left" Margin="50,1094,0,0" TextWrapping="Wrap" Text="Szomjuság: 0" VerticalAlignment="Top" FontSize="48" Foreground="Black" FontWeight="Bold"/>
+            <TextBlock Name="ehsegmero" HorizontalAlignment="Left" Margin="50,1030,0,0" TextWrapping="Wrap" Text="Éhség: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
+            <Button Content="Exit" HorizontalAlignment="Left" Margin="2139,1190,0,0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold" Width="200" Height="100" Click="Button_Click_2"/>
+            <TextBlock Name="Faratsagmero" HorizontalAlignment="Left" Margin="50,1232,0,0" TextWrapping="Wrap" Text="Fáratság: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
+            <TextBlock Name="scoremero" HorizontalAlignment="Left" Margin="1778,48,0,0" TextWrapping="Wrap" Text="Score: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
+            <TextBlock Name="scok" HorizontalAlignment="Left" Margin="1600,61,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="36"/>
+            <Image Name="kereszt" Visibility="Collapsed" HorizontalAlignment="Left" Height="268" Margin="1715,544,0,0" VerticalAlignment="Top" Width="268" Source="/23293-removebg-preview.png" RenderTransformOrigin="0.5,0.5">
+                <Image.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform/>
+                        <SkewTransform/>
+                        <RotateTransform Angle="-56.972"/>
+                        <TranslateTransform/>
+                    </TransformGroup>
+                </Image.RenderTransform>
+            </Image>
+            <TextBlock Name="vil" HorizontalAlignment="Left" Margin="713,48,0,0" TextWrapping="Wrap" Text="A rekordod: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
+
+        </Grid>
+    </Viewbox>
+</Window>
