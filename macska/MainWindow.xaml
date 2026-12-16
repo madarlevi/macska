@@ -1,9 +1,9 @@
-﻿<Window x:Class="rekamacsak.MainWindow"
+﻿<Window x:Class="macska.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:rekamacsak"
+        xmlns:local="clr-namespace:macska"
         mc:Ignorable="d"
         Title="MainWindow"
         Width="1920" Height="1080">
@@ -20,9 +20,20 @@
                     </TransformGroup>
                 </Image.RenderTransform>
             </Image>
-            <Image Name="macska" HorizontalAlignment="Left" Height="254" Margin="1618,546,0,0" VerticalAlignment="Top" Width="488" Source="/macska.png"/>
-            <Button Name="enni" FontSize="40" Content="Etetés" HorizontalAlignment="Left" Margin="50,50,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="Button_Click"/>
-            <Button Name="inni" FontSize="40" Content="Itatás" HorizontalAlignment="Left" Margin="50,150,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="Button_Click_1"/>
+            <Button Name="macska" Content="" HorizontalAlignment="Left" Margin="1581,0,0,0" VerticalAlignment="Center" Height="316" Width="412" BorderThickness="0,0,0,0" Click="macska_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}">
+                            <ContentPresenter/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+                <Button.Background>
+                    <ImageBrush ImageSource="/cat.png"/>
+                </Button.Background>
+            </Button>
+            <Button Name="enni" FontSize="40" Content="Egészségtelen kaja (20)" HorizontalAlignment="Left" Margin="50,52,0,0" VerticalAlignment="Top" Height="100" Width="450" Click="Button_Click" IsCancel="True"/>
+            <Button Name="inni" FontSize="40" Content="Itatás (10)" HorizontalAlignment="Left" Margin="50,250,0,0" VerticalAlignment="Top" Height="100" Width="450" Click="Button_Click_1"/>
             <Image Name="keksz" Visibility="Collapsed" HorizontalAlignment="Left" Height="116" Margin="1500,615,0,0" VerticalAlignment="Top" Width="149" Source="/17ac0f5a-b2df-426e-8a07-4f984662a6d0-removebg-preview.png"/>
             <Image Visibility="Collapsed" Name="viz" HorizontalAlignment="Left" Height="174" Margin="1498,586,0,0" VerticalAlignment="Top" Width="175" Source="/NaturAqua-természetes-ásványvíz-1_5-l-szénsavmentes-full-removebg-preview.png" RenderTransformOrigin="0.5,0.5">
                 <Image.RenderTransform>
@@ -35,8 +46,8 @@
                 </Image.RenderTransform>
             </Image>
             <TextBlock Name="dagatsagmero" HorizontalAlignment="Left" Margin="50,1163,0,0" TextWrapping="Wrap" Text="Dagatság: 0" VerticalAlignment="Top" Foreground="Black" FontSize="48" FontWeight="Bold"/>
-            <Button Name="edz" FontSize="40" Content="Edzél" HorizontalAlignment="Left" Margin="50,250,0,0" VerticalAlignment="Top" Height="100" Width="129" Click="edz_Click"/>
-            <TextBlock Name="viszaszam" HorizontalAlignment="Left" Margin="198,268,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="48" Text="" IsEnabled="False" Foreground="Black" FontWeight="Bold"/>
+            <Button Name="edz" FontSize="40" Content="Edzél (5)" HorizontalAlignment="Left" Margin="50,337,0,0" VerticalAlignment="Top" Height="100" Width="450" Click="edz_Click"/>
+            <TextBlock Name="viszaszam" HorizontalAlignment="Left" Margin="553,355,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="48" Text="" IsEnabled="False" Foreground="Black" FontWeight="Bold"/>
             <TextBlock Name="szomjmero" HorizontalAlignment="Left" Margin="50,1094,0,0" TextWrapping="Wrap" Text="Szomjuság: 0" VerticalAlignment="Top" FontSize="48" Foreground="Black" FontWeight="Bold"/>
             <TextBlock Name="ehsegmero" HorizontalAlignment="Left" Margin="50,1030,0,0" TextWrapping="Wrap" Text="Éhség: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
             <Button Content="Exit" HorizontalAlignment="Left" Margin="2139,1190,0,0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold" Width="200" Height="100" Click="Button_Click_2"/>
@@ -54,7 +65,9 @@
                 </Image.RenderTransform>
             </Image>
             <TextBlock Name="vil" HorizontalAlignment="Left" Margin="713,48,0,0" TextWrapping="Wrap" Text="A rekordod: 0" VerticalAlignment="Top" FontSize="48" FontWeight="Bold"/>
-
+            <TextBlock Name="penztb" HorizontalAlignment="Left" Margin="1314,48,0,0" TextWrapping="Wrap" Text="Pénz: 0" VerticalAlignment="Top" Width="315" Height="64" FontSize="48" FontWeight="Bold"/>
+            <Button Content="Egészséges kaja (30)" HorizontalAlignment="Left" Margin="50,152,0,0" VerticalAlignment="Top" Height="100" Width="450" FontSize="40" Click="Button_Click_3"/>
+            <Image Name="salata" Visibility="Collapsed" HorizontalAlignment="Left" Height="129" Margin="1433,639,0,0" VerticalAlignment="Top" Width="148" Source="/salata.png"/>
         </Grid>
     </Viewbox>
 </Window>

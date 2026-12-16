@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace rekamacsak
+namespace macska
 {
     /// <summary>
     /// Interaction logic for App.xaml

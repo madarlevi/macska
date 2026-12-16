@@ -12,14 +12,17 @@
     <None Remove="17ac0f5a-b2df-426e-8a07-4f984662a6d0-removebg-preview.png" />
     <None Remove="23293-removebg-preview.png" />
     <None Remove="4b5d1714-ad7c-4e06-b5bf-4582d94be2d2-removebg-preview.png" />
+    <None Remove="cat.png" />
     <None Remove="eves.mp3" />
     <None Remove="felelos-cica1-removebg-preview %281%29.png" />
     <None Remove="futas.mp3" />
     <None Remove="istockphoto-1293762741-612x612.jpg" />
     <None Remove="ivas.mp3" />
     <None Remove="ivas2.mp3" />
-    <None Remove="macska.png" />
+    <None Remove="macskany.mp3" />
+    <None Remove="meow.mp3" />
     <None Remove="NaturAqua-természetes-ásványvíz-1_5-l-szénsavmentes-full-removebg-preview.png" />
+    <None Remove="salata.png" />
   </ItemGroup>
 
   <ItemGroup>
@@ -32,11 +35,12 @@
     <Content Include="ivas2.mp3">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-  </ItemGroup>
-
-  <ItemGroup>
-    <PackageReference Include="FirebaseAdmin" Version="2.2.0" />
-    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <Content Include="macskany.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="meow.mp3">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>
@@ -44,8 +48,9 @@
     <Resource Include="23293-removebg-preview.png" />
     <Resource Include="4b5d1714-ad7c-4e06-b5bf-4582d94be2d2-removebg-preview.png" />
     <Resource Include="istockphoto-1293762741-612x612.jpg" />
-    <Resource Include="macska.png" />
+    <Resource Include="cat.png" />
     <Resource Include="NaturAqua-természetes-ásványvíz-1_5-l-szénsavmentes-full-removebg-preview.png" />
+    <Resource Include="salata.png" />
   </ItemGroup>
 
 </Project>
