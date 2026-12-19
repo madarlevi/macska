@@ -65,3 +65,10 @@ dotnet publish macska/macska.csproj -c Release -r win-x64 --self-contained true 
 ## Régebbi verziók
 
 Az 1.0–4.0.0 verziók zipjei a [Releases](https://github.com/madarlevi/macska/releases) oldalon vannak.
+
+## Licenc
+
+A forráskód [MIT licenc](LICENSE) alatt érhető el.
+
+A képek és hangok (a `macska/` mappában lévő `.png`, `.jpg` és `.mp3` fájlok)
+nem tartoznak az MIT licenc alá, ezek a saját tulajdonosaik jogai alatt állnak.
